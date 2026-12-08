@@ -28,7 +28,7 @@
       "title": "Visit LWN.net for Latest Linux News",
       "source": "LWN.net",
       "link": "https://lwn.net/",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     }
   ],
   "projects": [
@@ -119,6 +119,6 @@
       "source": "Kernel Newbies"
     }
   ],
-  "last_updated": "2026-12-07T04:52:22.471563",
+  "last_updated": "2026-12-08T08:48:47.140220",
   "version": "1.0"
 }
